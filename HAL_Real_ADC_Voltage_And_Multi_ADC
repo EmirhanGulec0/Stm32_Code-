@@ -22,9 +22,9 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
-#define VREFIN_Cal ((uint16_t*)((uint32_t)0x1FFFA2A))
+#define VREFIN_Cal ((uint16_t*)((uint32_t)0x1FFF7A2A))
 uint16_t adc_Value[2];
-float Vadc=0,Vdd=0;
+float Vadc=0,Vdda=0;
 int count=0;
 
 

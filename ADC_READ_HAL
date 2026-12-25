@@ -68,7 +68,7 @@ void Read_ADC()
 
 		 HAL_ADC_Stop(&hadc1);
 
-		 adc_volt=adc_value*3.3;
+		 adc_volt=adc_value*3.3/4095;
 	 }
 
 
